@@ -1,2 +1,3 @@
 User-agent: *
-Disallow: /go/
+Disallow: /ai-tools-uk-reviews/go/
+Sitemap: https://anish310899.github.io/ai-tools-uk-reviews/sitemap.xml
