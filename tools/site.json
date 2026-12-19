@@ -1,0 +1,17 @@
+{
+  "site_name": "AI Tools UK",
+  "base_url": "https://anish310899.github.io/ai-tools-uk-reviews",
+  "analytics_snippet": "",
+  "email_form_action": "",
+  "last_checked": "December 2026",
+  "links": {
+    "elevenlabs": {"name": "ElevenLabs", "url": "https://try.elevenlabs.io/9htdyzf7r338", "affiliate": true},
+    "speechify":  {"name": "Speechify",  "url": "https://speechify.com/", "affiliate": false},
+    "fliki":      {"name": "Fliki",      "url": "https://fliki.ai/", "affiliate": false},
+    "descript":   {"name": "Descript",   "url": "https://www.descript.com/", "affiliate": false},
+    "pictory":    {"name": "Pictory",    "url": "https://pictory.ai/", "affiliate": false},
+    "surfer":     {"name": "Surfer",     "url": "https://surferseo.com/", "affiliate": false},
+    "frase":      {"name": "Frase",      "url": "https://www.frase.io/", "affiliate": false},
+    "writesonic": {"name": "Writesonic", "url": "https://writesonic.com/", "affiliate": false}
+  }
+}
