@@ -5,7 +5,7 @@
   "email_form_action": "",
   "last_checked": "December 2026",
   "links": {
-    "elevenlabs": {"name": "ElevenLabs", "url": "https://elevenlabs.io/", "affiliate": false},
+    "elevenlabs": {"name": "ElevenLabs", "url": "https://try.elevenlabs.io/9htdyzf7r338", "affiliate": true},
     "speechify":  {"name": "Speechify",  "url": "https://speechify.com/", "affiliate": false},
     "fliki":      {"name": "Fliki",      "url": "https://fliki.ai/", "affiliate": false},
     "descript":   {"name": "Descript",   "url": "https://www.descript.com/", "affiliate": false},
